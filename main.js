@@ -7,6 +7,8 @@ import {TerrainCamera} from './TerrainCamera.js';
 const MAPS = {
   'Hills': 'heightmaps/hills.png',
   'Crater': 'heightmaps/crater.png',
+  'Bumps': 'heightmaps/bumps.png',
+  'Peaks': 'heightmaps/peaks.jpg',
 };
 const EYE_LEVEL = 15;
 const WALK_SPEED = 40;
